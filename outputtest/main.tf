@@ -5,7 +5,7 @@ triggers = {
 always_run = "${timestamp()}"
 }
   provisioner "local-exec" {
-    command = "echo hi"
+    command = "sleep 600"
   }
 }
 
